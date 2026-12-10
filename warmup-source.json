@@ -1,0 +1,173 @@
+{
+  "3": [
+    [
+      "Mệnh đề là câu khẳng định có đặc điểm nào?",
+      [
+        "Xác định được tính đúng hoặc sai",
+        "Luôn đúng",
+        "Luôn sai",
+        "Là câu hỏi"
+      ],
+      0,
+      "Một mệnh đề là câu khẳng định có tính đúng hoặc sai xác định."
+    ],
+    [
+      "Miền nghiệm của hệ bất phương trình là gì?",
+      [
+        "Hợp các miền nghiệm",
+        "Giao các miền nghiệm của từng bất phương trình",
+        "Toàn bộ mặt phẳng",
+        "Chỉ các đường thẳng biên"
+      ],
+      1,
+      "Miền nghiệm của hệ là phần chung của các miền nghiệm thành phần."
+    ],
+    [
+      "Với góc tù $\\alpha$, dấu của $\\sin\\alpha$ và $\\cos\\alpha$ là gì?",
+      [
+        "$\\sin\\alpha<0,\\ \\cos\\alpha<0$",
+        "$\\sin\\alpha>0,\\ \\cos\\alpha>0$",
+        "$\\sin\\alpha<0,\\ \\cos\\alpha>0$",
+        "$\\sin\\alpha>0,\\ \\cos\\alpha<0$"
+      ],
+      3,
+      "Với $90^\\circ<\\alpha<180^\\circ$, ta có $\\sin\\alpha>0$ và $\\cos\\alpha<0$."
+    ],
+    [
+      "Với ba điểm $A,B,C$, quy tắc ba điểm cho đẳng thức nào?",
+      [
+        "$\\overrightarrow{AB}+\\overrightarrow{AC}=\\overrightarrow{BC}$",
+        "$\\overrightarrow{AB}-\\overrightarrow{BC}=\\overrightarrow{AC}$",
+        "$\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$",
+        "$\\overrightarrow{BA}+\\overrightarrow{BC}=\\overrightarrow{AC}$"
+      ],
+      2,
+      "Quy tắc ba điểm: $\\overrightarrow{AB}+\\overrightarrow{BC}=\\overrightarrow{AC}$."
+    ],
+    [
+      "Độ lệch chuẩn $S$ liên hệ với phương sai $S^2$ như thế nào?",
+      [
+        "$S=\\dfrac{1}{S^2}$",
+        "$S=\\sqrt{S^2}$",
+        "$S=2S^2$",
+        "$S=(S^2)^2$"
+      ],
+      1,
+      "Độ lệch chuẩn là căn bậc hai không âm của phương sai: $S=\\sqrt{S^2}$."
+    ]
+  ],
+  "4": [
+    [
+      "Cho $A\\subset E$. Phần bù của $A$ trong $E$ là tập hợp nào?",
+      [
+        "$E\\cap A$",
+        "$A\\setminus E$",
+        "$E\\setminus A$",
+        "$E\\cup A$"
+      ],
+      2,
+      "Phần bù $C_EA=E\\setminus A$ gồm các phần tử thuộc $E$ nhưng không thuộc $A$."
+    ],
+    [
+      "Miền nghiệm của $ax+by\\le c$ ($a,b$ không đồng thời bằng $0$) là gì?",
+      [
+        "Một nửa mặt phẳng kể cả đường thẳng biên",
+        "Chỉ đường thẳng $ax+by=c$",
+        "Một nửa mặt phẳng không kể đường biên",
+        "Chỉ gốc tọa độ"
+      ],
+      0,
+      "Dấu $\\le$ cho biết đường thẳng $ax+by=c$ thuộc miền nghiệm."
+    ],
+    [
+      "Công thức diện tích tam giác theo hai cạnh $b,c$ và góc xen giữa $A$ là gì?",
+      [
+        "$S=bc\\sin A$",
+        "$S=\\dfrac{1}{2}bc\\cos A$",
+        "$S=2bc\\sin A$",
+        "$S=\\dfrac{1}{2}bc\\sin A$"
+      ],
+      3,
+      "Diện tích tam giác bằng nửa tích hai cạnh nhân với sin góc xen giữa: $S=\\dfrac{1}{2}bc\\sin A$."
+    ],
+    [
+      "Cho vectơ $\\vec{u}=(x;y)$. Tọa độ của $k\\vec{u}$ là gì?",
+      [
+        "$(x+k;y+k)$",
+        "$(kx;ky)$",
+        "$(kx;y)$",
+        "$(x;ky)$"
+      ],
+      1,
+      "Nhân một vectơ với một số: $k\\vec{u}=(kx;ky)$."
+    ],
+    [
+      "Công thức tính khoảng biến thiên của mẫu số liệu là gì?",
+      [
+        "$R=x_{\\max}+x_{\\min}$",
+        "$R=\\overline{x}-M_e$",
+        "$R=x_{\\max}-x_{\\min}$",
+        "$R=Q_3-Q_1$"
+      ],
+      2,
+      "Khoảng biến thiên là hiệu của giá trị lớn nhất và nhỏ nhất: $R=x_{\\max}-x_{\\min}$."
+    ]
+  ],
+  "5": [
+    [
+      "Tập hợp $A\\cup B$ gồm các phần tử nào?",
+      [
+        "Thuộc $A$ hoặc thuộc $B$",
+        "Thuộc đồng thời $A$ và $B$",
+        "Thuộc $A$ nhưng không thuộc $B$",
+        "Không thuộc $A$ và $B$"
+      ],
+      0,
+      "Hợp $A\\cup B$ gồm mọi phần tử thuộc ít nhất một trong hai tập hợp."
+    ],
+    [
+      "Với $a,b$ không đồng thời bằng $0$, đường thẳng $ax+by=c$ có thuộc miền nghiệm của $ax+by<c$ không?",
+      [
+        "Luôn thuộc",
+        "Không thuộc",
+        "Chỉ thuộc nếu $c=0$",
+        "Chỉ thuộc nếu $a=b$"
+      ],
+      1,
+      "Bất phương trình có dấu $<$ hoặc $>$ không chứa đường biên."
+    ],
+    [
+      "Công thức liên hệ hai góc bù nhau nào đúng (với $0^\\circ\\le\\alpha\\le180^\\circ$)?",
+      [
+        "$\\sin(180^\\circ-\\alpha)=-\\sin\\alpha$",
+        "$\\cos(180^\\circ-\\alpha)=\\cos\\alpha$",
+        "$\\sin(180^\\circ-\\alpha)=\\cos\\alpha$",
+        "$\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$"
+      ],
+      3,
+      "Hai góc bù nhau có cùng sin và có cos đối nhau: $\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$."
+    ],
+    [
+      "Cho vectơ $\\vec{u}=(x;y)$. Độ dài của vectơ được tính bằng công thức nào?",
+      [
+        "$|\\vec{u}|=|x+y|$",
+        "$|\\vec{u}|=x^2+y^2$",
+        "$|\\vec{u}|=\\sqrt{x^2+y^2}$",
+        "$|\\vec{u}|=\\sqrt{x+y}$"
+      ],
+      2,
+      "Độ dài vectơ là $|\\vec{u}|=\\sqrt{x^2+y^2}$."
+    ],
+    [
+      "Số trung bình của mẫu $x_1,x_2,\\ldots,x_n$ ($n\\ge3$) được tính thế nào?",
+      [
+        "$\\overline{x}=\\dfrac{x_1+x_n}{2}$",
+        "$\\overline{x}=\\dfrac{x_1+x_2+\\cdots+x_n}{n}$",
+        "$\\overline{x}=x_n-x_1$",
+        "$\\overline{x}=\\dfrac{x_1+x_2+\\cdots+x_n}{n-1}$"
+      ],
+      1,
+      "Số trung bình bằng tổng các giá trị chia cho số giá trị."
+    ]
+  ]
+}
